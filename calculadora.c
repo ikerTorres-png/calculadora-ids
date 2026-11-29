@@ -24,6 +24,10 @@ int main() {
  }
 
     // --- BLOQUE RESTA ---
+    if (opcion == 2) {
+     resultado = num1 - num2;
+     printf("Resultado de la resta: %.2f\n", resultado);
+ }
 
     // --- BLOQUE MULTIPLICACION ---
     if (opcion == 3) {
