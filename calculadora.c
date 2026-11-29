@@ -22,6 +22,10 @@ int main() {
     // --- BLOQUE RESTA ---
 
     // --- BLOQUE MULTIPLICACION ---
+    if (opcion == 3) {
+     resultado = num1 * num2;
+     printf("Resultado de la multiplicacion: %.2f\n", resultado);
+ }
 
     // --- BLOQUE DIVISION ---
 
