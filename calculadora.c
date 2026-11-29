@@ -2,6 +2,8 @@
 
 int main() {
     int opcion;
+    float num1, num2, resultado;
+
     printf("--- CALCULADORA ---\n");
     printf("1. Sumar\n");
     printf("2. Restar\n");
@@ -9,5 +11,19 @@ int main() {
     printf("4. Dividir\n");
     printf("Elige una opcion: ");
     scanf("%d", &opcion);
+
+    printf("Ingresa el primer numero: ");
+    scanf("%f", &num1);
+    printf("Ingresa el segundo numero: ");
+    scanf("%f", &num2);
+
+    // --- BLOQUE SUMA ---
+
+    // --- BLOQUE RESTA ---
+
+    // --- BLOQUE MULTIPLICACION ---
+
+    // --- BLOQUE DIVISION ---
+
     return 0;
 }
