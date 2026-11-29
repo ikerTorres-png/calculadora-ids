@@ -28,6 +28,14 @@ int main() {
  }
 
     // --- BLOQUE DIVISION ---
+    if (opcion == 4) {
+     if (num2 != 0) {
+         resultado = num1 / num2;
+         printf("Resultado de la division: %.2f\n", resultado);
+     } else {
+         printf("Error: No se puede dividir entre cero.\n");
+     }
+ }
 
     return 0;
 }
