@@ -18,6 +18,10 @@ int main() {
     scanf("%f", &num2);
 
     // --- BLOQUE SUMA ---
+    if (opcion == 1) {
+     resultado = num1 + num2;
+     printf("Resultado de la suma: %.2f\n", resultado);
+ }
 
     // --- BLOQUE RESTA ---
 
